@@ -1,0 +1,32 @@
+{
+  "model_version": "3.0.0",
+  "feature_names": [
+    "event_category_code",
+    "hour_of_day",
+    "cpu_percent",
+    "memory_percent",
+    "is_privileged",
+    "auth_failed_flag",
+    "auth_failure_count_window",
+    "suspicious_keyword_count",
+    "suspicious_process_flag",
+    "benign_app_flag",
+    "dst_port_risk",
+    "external_ip_flag",
+    "network_connection_flag",
+    "command_line_length",
+    "entropy_score",
+    "action_risk_code"
+  ],
+  "class_labels": [
+    "BENIGN",
+    "SUSPICIOUS",
+    "DANGEROUS"
+  ],
+  "models_count": 6,
+  "device_used": "cpu",
+  "trained_at": "2026-12-22T00:30:52.226936+00:00",
+  "dataset_name": "logzero_synthetic_dataset.csv",
+  "is_synthetic_dataset": true,
+  "dataset_disclaimer": "Controlled synthetic dataset generated from simulated benign, suspicious, and dangerous endpoint scenarios. Evaluation metrics reflect separation on this local dataset and do NOT represent real-world cybersecurity performance."
+}
